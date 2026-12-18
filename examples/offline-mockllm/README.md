@@ -2,8 +2,8 @@
 
 [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) (the UK AI Safety
 Institute's eval framework) records what an evaluation *produced*. PRML records
-what was *promised before it ran* — the metric, the threshold, the dataset, and
-the **model identity** — sealed to a SHA-256. Run the eval on a different model
+what was *promised*: the metric, the threshold, the dataset, and the **model
+identity**, sealed to a SHA-256. Run the eval on a different model
 than you pre-registered, and the seal breaks: the claim reads **TAMPERED**.
 
 This example runs a **real Inspect evaluation with the `mockllm` model**, so it
