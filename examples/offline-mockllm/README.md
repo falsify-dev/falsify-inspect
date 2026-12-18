@@ -75,9 +75,10 @@ glue code, the verdict lands in the eval log.
 
 ## What this does and does not prove
 
-- **Does:** prove the eval's identity (metric, comparator, threshold, dataset,
-  model, seed) was fixed before the result was known. Swapping the model — or
-  any sealed field — after the fact is detectable.
+- **Does:** let a reviewer check that the eval's identity (metric, comparator,
+  threshold, dataset, model, seed) matches the version sealed at lock time. Offline,
+  the lock time is your own clock; a registry receipt adds an independent one. A copy with the model, or any sealed field, swapped after the fact
+  no longer matches. It does not show when the result became known.
 - **Does not:** prove the score is correct, or that the producer ran the eval at
   all, or published every claim. PRML proves the bar was *locked*, never the
   *result*.
